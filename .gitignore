@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+ENV3/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# Virtual environment
+venv/
+ENV/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables / secrets
+.env
+.env.*
+.env.local
+secrets/
+*.key
+*.pem
+
+# Logs
+logs/
+*.log
+
+# Docker
+docker-compose.override.yml
+*.dockerignore
+
+# Terraform (if present)
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# Node
+node_modules/
+
+# Misc
+*.bak
+*.swp
+
+# JetBrains
+/.idea/
+
+# Local development overrides
+.local
+
+# Ignore built static files
+staticfiles/
+
+# Git LFS metadata
+.gitattributes
